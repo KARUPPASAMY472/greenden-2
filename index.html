@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Greendan</title>
+</head>
+<body>
+    <!--
+    1 call icon <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+</svg>
+    2 mail <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+</svg>
+
+    3. whatsapp <i class="fa-brands fa-whatsapp"></i>
+    4.facebook <i class="fa-brands fa-facebook"></i>
+    5.google <i class="fa-brands fa-google"></i>
+    6.book <i class="fa-solid fa-pencil"></i>
+ -->
+
+    <nav class="flex justify-around items-center gap-2 p-4 bg-white z-10 shadow-xl sticky top-0">
+        <img src="images/GreendenLogo.png" alt="" class="w-40 cursor-pointer">
+        <p class="hidden md:flex gap-4 ">
+            <a href="#" class="text-gray-400 hover:underline hover:text-black ">WHY CHOOSE US</a>
+            <a href="prodection.html" class="text-gray-400 hover:underline hover:text-black ">PRODUCTION</a>
+            <a href="#" class="text-gray-400 hover:underline hover:text-black ">PRODUCT SHOWCASE</a>
+            <a href="contact.html" class="text-gray-400 hover:underline hover:text-black ">BOOK NOW</a>
+        </p>
+        <div class="flex px-0 bg-gray-100 rounded-3xl w-52 cursor-pointer items-center">
+            <div class="py-4 px-2"><i class="fa-brands fa-whatsapp  text-green-600 "></i></div>
+            <p class="text-green-600 text-sm">CHAT WITH US ON WHATSAPP</p>
+        </div>
+        <div class="md:hidden">
+        <i class="fa-solid fa-bars cursor-pointer md:hidden "></i>
+        </div>
+    </nav>
+
+    <section>
+        <img src="images/mainpage.jpg" alt="" class="w-full h-96">
+    </section>
+
+    <section class="">
+        <div class="my-10 p-4 px-10 grid grid-cols-2">
+        <div class="w-40 ">
+            <img src="images/icon1.png" alt="" class="w-20">
+            <p>14 Years of Expertise in Custom Solid Wood Furniture</p>
+        </div>
+
+        <div class="">
+            <img src="images/icon2.png" alt="" class="w-20">
+            <p>Quality Custom Furniture in Diverse Woods</p>
+        </div>
+
+        <div>
+            <img src="images/icon3.png" alt="" class="w-20">
+            <p>No Minimum Order Quantity</p>
+        </div>
+
+        <div>
+            <img src="images/icon4.png" alt="" class="w-20">
+            <p>Perfect for All Spaces</p>
+        </div>
+        </div>
+    </section>
+
+    <section class="flex justify-between items-center g-14 flex-wrap  md:flex-nowrap">
+        <div class="bg-red-100 px-0 py-10 md:w-98 p-10 ">
+            <div class="md:pl-24">
+                <h1 class="font-bold text-center py-4"><span  class="font-bold text-6xl">Book Your</span>
+                    <span class="font-bold text-5xl">Consultation</span> <span class="font-bold text-6xl">Today!</span> </h1>
+                <p class="text-center text-2xl text-gray-700 py-6">Transform Your Designs into RealityExpertly Crafted Custom Solid Wood Furniture</p>
+            </div>
+            <div class="md:ml-25">
+                <img src="images/collaction1.jpg" alt="" class="w-90">
+            </div>
+        </div>
+        <div class="p-10 px-11">
+            <h2 class="text-center">Request Your Free Consultation:</h2>
+            <div>
+            <form action="">
+                <input type="text" placeholder="Your Name" required class="border border-gray-300 w-full my-4 p-4 focus:outline-none">
+                <input type="text" placeholder="Your Name" required class="border border-gray-300 w-full my-4 p-4 focus:outline-none">
+                <input type="text" placeholder="Your Name" required class="border border-gray-300 w-full my-4 p-4 focus:outline-none">
+                <textarea name="" id="" placeholder="Your Message" required class="border border-gray-300 my-2 w-full p-4 py-6 focus:outline-none"></textarea>
+                <button type="submit" class=" float-right bg-black text-white p-2 px-6 rounded-xl hover:bg-gray-700"> SUBMIT </button>
+            </form>
+            </div>
+        </div>
+    </section>
+
+    <section class=" p-6">
+        <div>
+            <h2 class="font-bold text-2xl py-4">PRODUCTION</h2>
+            <p class=" text-xl py-4">Detail the process of selecting woods, designing, and crafting the furniture
+            </p>
+        </div>
+        <!-- grid-column-->
+        <div class="md:grid grid-cols-2 gap-1">
+
+        
+        <!-- grid-column -1 -->
+        <div class="grid grid-cols-4  gap-1 p-2 items-center">
+
+            <!-- grid column-1.1 -->
+            <div class="grid-cols-1 ">
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid1.jpg" alt="" class="min-h-40 h-48">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 1</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid2.jpg" alt="" class="min-h-40 h-48">
+                <div class="absolute bottom-6 left-4 text-white ">
+                    <h2 class="shadow-3xl">STEP 2</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid3.jpg" alt="" class="min-h-40 h-48">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 3</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            </div>
+
+            <!--  -->
+            <div class="col-span-2">
+                 <div class="py-1">
+                <div class="relative">
+                <img src="images/grid4.jpg" alt="" class="w-42 h-72">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 4</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+
+             <div class="py-1">
+                <div class="relative">
+                <img src="images/grid5.jpg" alt="" class="w-42 h-72">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 5</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+
+            </div>
+
+
+            
+            <!-- grid column-3 -->
+            <div class="grid-cols-1 ">
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid6.jpg" alt="" class="min-h-40 h-48">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 6</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid7.jpg" alt="" class="min-h-40 h-48">
+                <div class="absolute bottom-6 left-4 text-white ">
+                    <h2 class="shadow-3xl">STEP 7</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid8.jpg" alt="" class="min-h-40 h-48">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 8</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            </div>
+
+
+
+        </div>
+
+        <!-- grid-column -2 -->
+
+
+        <div class="grid grid-cols-3  gap-1 justify-center items-center">
+
+            <!-- grid column-2.1 -->
+            <div class="col-span-1">
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid9.jpg" alt="" class=" inline min-w-40 h-48">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 9</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid10.jpg" alt="" class="inline min-w-40 h-48">
+                <div class="absolute bottom-6 left-4 text-white ">
+                    <h2 class="shadow-3xl">STEP 10</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="py-1">
+                <div class="relative">
+                <img src="images/grid11.jpg" alt="" class="inline min-w-40 h-48">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 11</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+            </div>
+
+            <!--  -->
+            <div class="col-span-2">
+                 <div class="py-1">
+                <div class="relative">
+                <img src="images/grid12.jpg" alt="" class="min-w-96 h-72">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 12</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+
+             <div class="py-1">
+                <div class="relative">
+                <img src="images/grid13.jpg" alt="" class="min-w-96 h-72">
+                <div class="absolute bottom-2 left-4 text-lg text-white">
+                    <h2 class="shadow-3xl">STEP 13</h2>
+                    <p class="shadow-3xl">Creating Moulds</p>
+                </div>
+                </div>
+            </div>
+
+
+            </div>
+
+
+            
+            
+
+
+
+        </div>
+
+
+</div>
+
+    </section>
+
+
+
+    <section class="my-2 mb-0  p-2 px-10 md:flex justify-around items-center gap-36 bg-red-100  md:justify-center">
+        <div class="flex  mb-32">
+            <div class="relative">
+            <img src="images/position1.jpg" alt="" class="w-52 h-60 absolute left-24 top-28 md:max-w-64">
+            <img src="images/position2.jpg" alt="" class="w-52 h-60 md:max-w-64">
+            </div>
+
+        </div>
+        <div class="p-10  md:w-96">
+            <h2 class="text-green-600 text-xl py-4">Your Trusted Solid Wood OEM Partner</h2>
+            <h1 class="py-4 text-xl">ABOUT GREENDEN</h1>
+
+            <p class="py-2 text-gray-400">Boasting 14 years of solid wood craftsmanship, we specialize in creating custom-made furniture using quality materials like Oak, Ash, Nyatoh, Walnuts, Rubberwood, KSK, Pine and more.</p>
+            <p  class="py-2 text-gray-400">Our offerings include solid wood cabinet legs, table legs, dining chairs, and bespoke furniture, all available with No MOQ requirements. Catering to B2B manufacturers, our craftsmanship ensures excellence for residential spaces, restaurants, commercial buildings, offices, hotels, and beyond.</p>
+            <div class="my-10">
+                <a href="#" class="px-8 p-2 border-2 border-red-900 text-red-900 hover:bg-red-200">BOOK CONSULTATION NOW</a>
+            </div>
+        </div>
+
+        
+    </section>
+
+
+    <section class="bg-red-800 p-10 text-gray-300 ">
+
+    <div class="text-center md:flex justify-center items-center gap-10">
+        
+        <div class="md:h-96">
+            <h2 class="p-10 md:w-96 text-2xl">Transform Your Designs into Reality : Expertly Crafted Custom Solid Wood Furniture.</h2>
+        </div>
+        <div class=" md:p-2 h-96">
+            <div class="py-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="inline w-14 p-2 " fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                    </svg>
+                <p>+603-6140 1103 / +603-6150 2187</p>
+            </div>
+            
+        <div class="py-4">
+            <i class="fa-brands fa-whatsapp inline text-3xl"></i>
+            <p>+6012-364 9400</p>
+        </div>
+
+        <div class="py-4">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="inline w-14 p-2 " viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                </svg>
+                <p>+603-6140 1103 / +603-6150 2187</p>
+            </div>
+
+        </div>
+        
+            <div class="py-4 md:h-96">
+                <p class="py-4 md:text-xl ">Follow Us On</p>
+            <i class="fa-brands fa-facebook font-bold text-3xl"></i>
+        </div>
+
+        </div>
+        <hr>
+        <div class="p-2 text-center">
+            <p>Copyright © Greenden (1124740W). All Rights Reserved.</p>
+        </div>
+    </section>
+
+
+    <section class="flex justify-around items-center p-4 bg-white sticky bottom-0 md:hidden">
+        <div class="flex gap-2 items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 p-2 t bg-gray-200 rounded-full" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+</svg>
+<p>Call Us</p>
+        </div>
+        <div class="flex gap-2 items-center">
+            <i class="fa-brands fa-whatsapp text-green-500"></i>
+            <p>WhatsApp</p>
+        </div>
+        <div class="flex gap-2 items-center">
+            <i class="fa-solid fa-pencil"></i>
+            Book Now
+        </div>
+    </section>
+</body>
+</html>
+
+
