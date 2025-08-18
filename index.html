@@ -25,10 +25,10 @@
     <nav class="flex justify-around items-center gap-2 p-4 bg-white z-10 shadow-xl sticky top-0">
         <img src="images/GreendenLogo.png" alt="" class="w-40 cursor-pointer">
         <p class="hidden md:flex gap-4 ">
-            <a href="#" class="text-gray-400 hover:underline hover:text-black ">WHY CHOOSE US</a>
+            <a href="#choose" class="text-gray-400 hover:underline hover:text-black ">WHY CHOOSE US</a>
             <a href="prodection.html" class="text-gray-400 hover:underline hover:text-black ">PRODUCTION</a>
-            <a href="#" class="text-gray-400 hover:underline hover:text-black ">PRODUCT SHOWCASE</a>
-            <a href="contact.html" class="text-gray-400 hover:underline hover:text-black ">BOOK NOW</a>
+            <a href="#booking" class="text-gray-400 hover:underline hover:text-black ">BOOK NOW</a>
+            <a href="contact.html" class="text-gray-400 hover:underline hover:text-black ">CONTACT</a>
         </p>
         <div class="flex px-0 bg-gray-100 rounded-3xl w-52 cursor-pointer items-center">
             <div class="py-4 px-2"><i class="fa-brands fa-whatsapp  text-green-600 "></i></div>
@@ -39,13 +39,16 @@
         </div>
     </nav>
 
-    <section>
-        <img src="images/mainpage.jpg" alt="" class="w-full h-96">
+    <section class="flex justify-around items-center gap-2 p-2 py-6 flex-wrap my-4 bg-red-200 ">
+        <div class="w-5/6/5">
+        <img src="images/mainpage.jpg" alt="" class="min-w-5/6 h-96 md:w-5/6">
+        </div>
+        <div class="w-96 text-2xl font-bold text-gray-100">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima, nobis? Aperiam quo labore ipsa rerum deserunt impedit facere esse harum consectetur illum quos magnam, odio excepturi vero tempora veritatis earum?</div>
     </section>
 
     <section class="">
         <div class="my-10 p-4 px-10 grid grid-cols-2">
-        <div class="w-40 ">
+        <div class="w-40">
             <img src="images/icon1.png" alt="" class="w-20">
             <p>14 Years of Expertise in Custom Solid Wood Furniture</p>
         </div>
@@ -67,7 +70,7 @@
         </div>
     </section>
 
-    <section class="flex justify-between items-center g-14 flex-wrap  md:flex-nowrap">
+    <section id="booking" class="flex justify-between items-center g-14 flex-wrap  md:flex-nowrap">
         <div class="bg-red-100 px-0 py-10 md:w-98 p-10 ">
             <div class="md:pl-24">
                 <h1 class="font-bold text-center py-4"><span  class="font-bold text-6xl">Book Your</span>
@@ -92,7 +95,7 @@
         </div>
     </section>
 
-    <section class=" p-6">
+    <section class=" p-6" id="choose">
         <div>
             <h2 class="font-bold text-2xl py-4">PRODUCTION</h2>
             <p class=" text-xl py-4">Detail the process of selecting woods, designing, and crafting the furniture
@@ -303,7 +306,7 @@
             <p class="py-2 text-gray-400">Boasting 14 years of solid wood craftsmanship, we specialize in creating custom-made furniture using quality materials like Oak, Ash, Nyatoh, Walnuts, Rubberwood, KSK, Pine and more.</p>
             <p  class="py-2 text-gray-400">Our offerings include solid wood cabinet legs, table legs, dining chairs, and bespoke furniture, all available with No MOQ requirements. Catering to B2B manufacturers, our craftsmanship ensures excellence for residential spaces, restaurants, commercial buildings, offices, hotels, and beyond.</p>
             <div class="my-10">
-                <a href="#" class="px-8 p-2 border-2 border-red-900 text-red-900 hover:bg-red-200">BOOK CONSULTATION NOW</a>
+                <a href="#" class="px-4 text-xs p-2 border-2 border-red-900 text-red-900 hover:bg-red-200 md:text-lg">BOOK CONSULTATION NOW</a>
             </div>
         </div>
 
@@ -354,17 +357,17 @@
 
 
     <section class="flex justify-around items-center p-4 bg-white sticky bottom-0 md:hidden">
-        <div class="flex gap-2 items-center">
+        <div class="flex gap-2 items-center cursor-pointer">
             <svg xmlns="http://www.w3.org/2000/svg" class="w-8 p-2 t bg-gray-200 rounded-full" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
   <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
 </svg>
 <p>Call Us</p>
         </div>
-        <div class="flex gap-2 items-center">
+        <div class="flex gap-2 items-center cursor-pointer">
             <i class="fa-brands fa-whatsapp text-green-500"></i>
             <p>WhatsApp</p>
         </div>
-        <div class="flex gap-2 items-center">
+        <div class="flex gap-2 items-center cursor-pointer">
             <i class="fa-solid fa-pencil"></i>
             Book Now
         </div>
